@@ -14,3 +14,8 @@ sh latest
 
 cpanel
 Password Strength Configuration
+
+http://sphinxsearch.com/files/sphinx-2.2.10-1.rhel7.x86_64.rpm
+yum -y install postgresql-libs unixODBC
+rpm -Uvh sphinx-2.2.10-1.rhel7.x86_64.rpm
+
