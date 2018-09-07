@@ -2,6 +2,7 @@ instalação do centos
 Fazer a partição manual
 
 `yum -y install net-tools`
+
 yum -y install nano wget
 
 systemctl stop NetworkManager.service
