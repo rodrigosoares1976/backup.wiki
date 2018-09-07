@@ -11,3 +11,6 @@ cd ~
 wget https://securedownloads.cpanel.net/latest
 
 sh latest
+
+cpanel
+Password Strength Configuration
